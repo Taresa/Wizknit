@@ -50,6 +50,24 @@ Features for after version one are listed under Future enhancements.
 | More styles and panels | Raglan, cardigans |
 | Sharing with friends | Needed before competing with other tools |
 
+## Parity roadmap
+
+What popular tools offer that the list above does not yet cover in full. All of it comes after version one, and cables and lace stay the first priority.
+
+| Order | Feature | Seen in | Why |
+| --- | --- | --- | --- |
+| 1 | Keep the screen awake on phones and tablets (with an on/off switch) | Not checked | The knitter can read the pattern without touching the screen |
+| 1 | Saved measurements and patterns | CustomFit (discontinued), KnitFit | Avoids re-entering or losing entries |
+| 1 | Centimeters and standard sizes | KnitsThatFit | Friends will need them |
+| 2 | Row counter, place marker and reminders | knitCompanion | Spoken notes build on this |
+| 2 | Voice “next” and “back” | knitCompanion, InterTwined (“next” only) | Expected alongside spoken notes |
+| 3 | Raglan, drop shoulder, cardigan and vest | KnitsThatFit, Knittable (raglan only), CustomFit (discontinued) | More styles |
+| 3 | Top-down and in-the-round construction | KnitsThatFit | Knitter preference |
+| 3 | Waist and hip shaping | KnitsThatFit (takes these measurements) | Better custom fit |
+| Later | PDF pattern import | knitCompanion, InterTwined | Large job and a different product |
+
+A social feed and native phone apps are left out for now.
+
 ## Risks, open questions and next steps
 
 The biggest risk is that custom sizing breaks cable and lace repeats or changes the fit. Each panel needs a knitted test before sharing.

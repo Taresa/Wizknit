@@ -80,8 +80,11 @@ Swatches and trials do not prove a whole sweater fits. A full test sweater is un
 | V-neck adds shaping and testing | Crew neck first; V-neck has its own date |
 | Little time to knit | Trial only the risky shaping |
 
+## Confirmed
+
+- Taresa’s mom works from paper, so printing matters more than phone layout.
+
 ## Assumptions to confirm
 
 - Taresa or her mom knits the swatches and trials.
-- Mom works from paper, so printing matters more than phone layout.
 - Measurements are in inches.
