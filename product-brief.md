@@ -22,6 +22,7 @@ Custom sweater generators already exist, so the app needs to win on the knitting
 | [Knittable](https://www.knittable.com/en/patterns/sweater/) | Custom raglan sweaters | Raglan alone would not set us apart |
 | [knitCompanion](https://www.knitcompanion.com/) | Row tracking, recorded audio notes, voice commands on Apple | Tracks patterns rather than fitting sweaters |
 | [InterTwined](https://www.tryintertwined.com/) | Imports a PDF pattern; "Next row" voice command | Does not generate patterns |
+| [Knit Impression](https://www.knitimpression.com/) | Free personalized pattern from body measurements and gauge | One top-down seamless style; not tried ([Ravelry research](research/ravelry-free-sweaters.md)) |
 
 **Proposed differentiator: say where you are in your own words, and the app finds the spot.** The knitter says where they stopped or what went wrong. AI finds the section, row and repeat, and the knitter confirms it. Voice row commands and audio notes already exist. A search on December 23, 2026 found no app that places a spoken note in the pattern, but the apps were not installed or tried.
 
