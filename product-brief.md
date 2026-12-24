@@ -68,6 +68,16 @@ What popular tools offer that the list above does not yet cover in full. All of 
 
 A social feed and native phone apps are left out for now.
 
+### Online designs and Ravelry (later)
+
+| Feature | Notes |
+| --- | --- |
+| Save designs online | Needs user accounts; builds on saved measurements and patterns |
+| Share designs | The owner chooses who can see a design; body measurements stay private unless the owner includes them |
+| Convert to standard sizes | Turns a personal pattern into XS, S, M, L and XL (called grading), using a published body measurement chart rather than the author’s own measurements. Each size needs its fit and stitch repeats checked |
+| Publish on Ravelry | The author exports the graded pattern and publishes it on Ravelry, free or for sale. Still to check: Ravelry’s rules and fees for selling |
+| Upload to Ravelry | The user connects their own Ravelry account and confirms each upload. Still to check: what Ravelry lets an outside app upload. It may allow a project entry but not a pattern file |
+
 ## Risks, open questions and next steps
 
 The biggest risk is that custom sizing breaks cable and lace repeats or changes the fit. Each panel needs a knitted test before sharing.
