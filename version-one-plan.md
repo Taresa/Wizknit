@@ -19,7 +19,10 @@ Version one passes when:
 | Body measurements, ease and swatch gauge | Cardigans, raglan, drop shoulder |
 | Crew and V-neck pullover, set-in sleeves | Cables and lace |
 | Written instructions and a dimensioned schematic | Accounts, saved projects, sharing |
+| Check measurements: what a piece should measure at key points | |
 | Printing from a web page | Spoken notes inside the app |
+
+Check measurements appear after the ribbing, at the underarm, at the end of armhole shaping, and before the shoulders and sleeve cap. Each says which two points to measure between. The numbers come from the final stitch and row counts, so they match the instructions.
 
 The pattern math is ordinary code with fixed formulas, so the same inputs always give the same pattern and every count can be tested. AI helps write the code but does not calculate patterns.
 
