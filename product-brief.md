@@ -75,8 +75,27 @@ A social feed and native phone apps are left out for now.
 | Save designs online | Needs user accounts; builds on saved measurements and patterns |
 | Share designs | The owner chooses who can see a design; body measurements stay private unless the owner includes them |
 | Convert to standard sizes | Turns a personal pattern into XS, S, M, L and XL (called grading), using a published body measurement chart rather than the author’s own measurements. Each size needs its fit and stitch repeats checked |
-| Publish on Ravelry | The author exports the graded pattern and publishes it on Ravelry, free or for sale. Still to check: Ravelry’s rules and fees for selling |
-| Upload to Ravelry | The user connects their own Ravelry account and confirms each upload. Still to check: what Ravelry lets an outside app upload. It may allow a project entry but not a pattern file |
+| Ravelry-ready export | A complete, standard knitting pattern that the author publishes on Ravelry. The app does not upload it. Sales and test knitters are the author’s responsibility |
+| Edit a pattern | The author describes a change or fix in plain language. AI proposes the edit, the author sees what changes and confirms, and the counts are rechecked |
+| Learn from edits | With the author’s permission, edits are collected and reviewed. Recurring fixes become changes to the formulas or wording, which must pass tests before release |
+
+**Standards source:** [The Knitting Guild Association (TKGA)](https://tkga.org/) is the primary source for pattern components. Its public material used here is a [sample pattern](https://tkga.org/wp-content/uploads/2017/01/Sample%20Pattern%20format%20for%20website.pdf), [How to Read a Knitting Pattern](https://tkga.org/wp-content/uploads/2019/03/How%20to%20Read%20a%20Knitting%20Pattern.pdf) and [Schematics](https://tkga.org/wp-content/uploads/issue_archives/2023/Spring/DE_STID_Schematics_Final_upload.pdf). These are guidance and examples, not one formal standard.
+
+**A Ravelry-ready pattern includes, in this order:**
+
+1. Name, designer, yarn weight and skill level ([Craft Yarn Council criteria](https://www.craftyarncouncil.com/standards), which TKGA points to)
+2. Sizes, written as XS (S, M, L, XL), and finished measurements with ease
+3. Materials: yarn, amount for each size, needles and notions
+4. Gauge, naming the stitch pattern it was measured in
+5. Abbreviations and stitch patterns, with charts when used
+6. Instructions for each piece, then finishing
+7. Schematics drawn to scale
+
+**Schematic rules from TKGA:** take measurements from the final stitch counts, including seam (selvedge) stitches on flat pieces. Show body width, cross back, back neck width, shoulder width, length to underarm, armhole length, overall length, cuff width, upper arm width and sleeve length. If a pattern gives inches and centimeters, carry both throughout.
+
+**Our additions, not from TKGA:** photo, description, copyright and usage terms, and version number and date.
+
+The app does not change its own formulas automatically. One author’s fix may be a personal preference or a mistake, and the same inputs must keep giving the same pattern within a version.
 
 ## Risks, open questions and next steps
 
