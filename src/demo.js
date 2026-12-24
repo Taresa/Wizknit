@@ -2,7 +2,8 @@ import { calculate } from './calc.js';
 import { sample } from './sample.js';
 
 const { body, sleeve } = calculate(sample);
-const inches = (stitchCount) => (stitchCount / (sample.stitchGauge / 4)).toFixed(1);
+// Finished width: flat pieces lose one selvedge stitch per side in the seam.
+const inches = (stitchCount) => ((stitchCount - 2) / (sample.stitchGauge / 4)).toFixed(1);
 const { armhole } = body;
 const { cap } = sleeve;
 
@@ -12,7 +13,7 @@ console.log(`BODY (back; front is the same until necklines are added)
   Armholes, each side: bind off ${armhole.first}, then ${armhole.second}, then decrease 1 st every other row ${armhole.decreases} times
   ${body.crossBack} sts remain (${inches(body.crossBack)} in); armhole is ${body.armholeRows} rows
   Shoulders, each side over ${body.slopeRows} rows: bind off ${body.shoulderSteps.join(', ')} sts
-  Back neck: ${body.neck} sts (${inches(body.neck)} in)
+  Back neck: ${body.neck} sts (${(body.neck / (sample.stitchGauge / 4)).toFixed(1)} in)
 
 SLEEVE (make 2)
   Cast on ${sleeve.castOn} sts, rib ${sleeve.ribRows} rows

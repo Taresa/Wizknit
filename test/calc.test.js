@@ -12,10 +12,11 @@ test('same inputs give the same pattern', () => {
 
 test('finished widths are within half an inch of the request', () => {
   const close = (stitches, inches) => assert.ok(Math.abs(stitches / perInch - inches) <= 0.5);
-  close(body.castOn, (sample.chest + sample.ease) / 2);
-  close(body.crossBack, sample.crossBack);
+  const seamed = (stitches) => stitches - 2; // less the two selvedge stitches
+  close(seamed(body.castOn), (sample.chest + sample.ease) / 2);
+  close(seamed(body.crossBack), sample.crossBack);
   close(body.neck, sample.neckWidth);
-  close(sleeve.upper, sample.upperArm + sample.upperArmEase);
+  close(seamed(sleeve.upper), sample.upperArm + sample.upperArmEase);
 });
 
 test('stitch counts add up', () => {

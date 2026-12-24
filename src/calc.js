@@ -5,6 +5,7 @@
 const CAP_EASE = 0.25; // extra length on each half of the sleeve cap
 const CAP_TOP_WIDTH = 3; // width bound off at the top of the cap
 const SLEEVE_STRAIGHT = 1; // worked even below the underarm
+const SELVEDGE = 2; // one stitch per side, taken up by the seam
 
 const even = (n) => 2 * Math.round(n / 2);
 
@@ -47,10 +48,10 @@ function bodyPiece(input, stitches, rows) {
   // Two bind-off rows per armhole step, then one decrease every other row.
   if (armholeRows < 4 + 2 * armhole.decreases) throw new Error('armholeDepth is too short for the shaping');
 
-  const shoulder = (crossBack - neck) / 2;
+  const shoulder = (crossBack + SELVEDGE - neck) / 2;
   const shoulderSteps = split(shoulder, Math.max(1, slopeRows / 2));
 
-  return { castOn, crossBack, neck, ribRows, underarmRows, armhole, armholeRows, slopeRows, shoulderSteps };
+  return { castOn: castOn + SELVEDGE, crossBack: crossBack + SELVEDGE, neck, ribRows, underarmRows, armhole, armholeRows, slopeRows, shoulderSteps };
 }
 
 function sleevePiece(input, armhole, armholeLength, stitches, rows, stitchesPerInch, rowsPerInch) {
@@ -85,8 +86,8 @@ function sleevePiece(input, armhole, armholeLength, stitches, rows, stitchesPerI
   const capLength = flat + Math.hypot(across, shapingCapRows / rowsPerInch);
 
   return {
-    castOn, upper, ribRows, underarmRows, increaseRows,
-    cap: { first, second, decreases, top, rows: capRows, length: capLength },
+    castOn: castOn + SELVEDGE, upper: upper + SELVEDGE, ribRows, underarmRows, increaseRows,
+    cap: { first, second, decreases, top: top + SELVEDGE, rows: capRows, length: capLength },
   };
 }
 
