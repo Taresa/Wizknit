@@ -67,4 +67,4 @@ The biggest risk is that custom sizing breaks cable and lace repeats or changes 
 - [ ] Ask knitting friends where they lose their place
 - [ ] Confirm Taresa’s mom’s copy of Sweater Wizard still opens and prints ([Ravelry lists it as discontinued](https://api.ravelry.com/patterns/library/sweater-wizard))
 - [ ] Collect Sweater Wizard printouts and settings
-- [ ] Create the GitHub repo and add this brief
+- [x] Create the GitHub repo and add this brief
