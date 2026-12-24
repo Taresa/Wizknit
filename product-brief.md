@@ -1,0 +1,70 @@
+# Sweater pattern app product brief
+
+Dec 23, 2026 · @Taresa
+
+## Overview
+
+An app that creates sweater patterns from a person’s measurements and keeps the knitter’s place as they work. The first milestone is a Sweater Wizard replacement for Taresa’s mom by February 25, 2027. Later, it will be shared with friends, with the goal of competing with existing tools.
+
+**Problem:** Cable and lace patterns take a lot of tracking, and it is easy to lose your place.
+
+**Audience (proposed):** Knitters who want a custom fit and enjoy cables and lace, including people returning to knitting.
+
+## Market and differentiators
+
+Custom sweater generators already exist, so the app needs to win on the knitting experience.
+
+| Tool | What it offers | Gap or concern |
+| --- | --- | --- |
+| [KnitsThatFit](https://apps.apple.com/us/app/knitsthatfit-sweaters-premium/id1051125077) | Custom pullovers and cardigans, including set-in sleeves | A reviewer found the interface tricky |
+| [CustomFit](https://www.ravelry.com/patterns/library/customfit) | Patterns from gauge and body measurements, set-in sleeves | Listed as discontinued |
+| [KnitFit](https://apps.apple.com/us/app/knitfit/id1527557415) | Custom sizing and project library | Reviews cite usability and login problems |
+| [Knittable](https://www.knittable.com/en/patterns/sweater/) | Custom raglan sweaters | Raglan alone would not set us apart |
+| [knitCompanion](https://www.knitcompanion.com/) | Row tracking, recorded audio notes, voice commands on Apple | Tracks patterns rather than fitting sweaters |
+| [InterTwined](https://www.tryintertwined.com/) | Imports a PDF pattern; "Next row" voice command | Does not generate patterns |
+
+**Proposed differentiator: say where you are in your own words, and the app finds the spot.** The knitter says where they stopped or what went wrong. AI finds the section, row and repeat, and the knitter confirms it. Voice row commands and audio notes already exist. A search on December 23, 2026 found no app that places a spoken note in the pattern, but the apps were not installed or tried.
+
+## First version (proposed)
+
+The first version is a web app for a plain set-in sleeve sweater. It is a Sweater Wizard replacement for Taresa’s mom, not yet a competitive product: existing tools already make custom set-in sleeve sweaters. Cables and lace, which Taresa’s mom loves, come after version one.
+
+1. Enter body measurements, ease and swatch gauge.
+2. Generate printable written instructions and a dimensioned schematic.
+3. By January 6: collect Sweater Wizard printouts and the inputs behind them.
+4. By January 20: match a plain set-in sleeve sweater against those printouts.
+5. By February 5: knit test swatches and check the fit calculations.
+6. By February 18: fix problems and finish the printout.
+
+Features for after version one are listed under Future enhancements.
+
+## Future enhancements
+
+| Enhancement | Notes |
+| --- | --- |
+| Cable and lace panels | First priority for Taresa’s mom |
+| Place tracking and spoken notes | AI matches a note to a row and the knitter confirms |
+| Photo try-on | Knitter sees themselves in the planned sweater; illustrates the look, not the exact fit |
+| Live preview | Drawing updates as fit and length change |
+| Recalculation mid-project | Adjusts for a new gauge or length |
+| More styles and panels | Raglan, cardigans, V-necks |
+| Sharing with friends | Needed before competing with other tools |
+
+## Risks, open questions and next steps
+
+The biggest risk is that custom sizing breaks cable and lace repeats or changes the fit. Each panel needs a knitted test before sharing.
+
+**Open questions**
+
+- What is the app called?
+- Which cable and lace panels does Taresa’s mom like best?
+- Should spoken audio be saved, or only the text?
+- Will it be free for friends, and how might it earn money later?
+
+**Next steps**
+
+- [ ] Try Knittable, KnitsThatFit and knitCompanion
+- [ ] Ask knitting friends where they lose their place
+- [ ] Confirm Taresa’s mom’s copy of Sweater Wizard still opens and prints ([Ravelry lists it as discontinued](https://api.ravelry.com/patterns/library/sweater-wizard))
+- [ ] Collect Sweater Wizard printouts and settings
+- [ ] Create the GitHub repo and add this brief
