@@ -6,7 +6,7 @@ Read December 23, 2026, from a search for free knitted sweater patterns. TKGA re
 
 - Listing pages for 10 patterns: [Step by Step](https://www.ravelry.com/patterns/library/step-by-step-sweater), [Figgjo](https://www.ravelry.com/patterns/library/figgjo), [First Impression](https://www.ravelry.com/patterns/library/first-impression-sweater), [Roomy Raglan](https://www.ravelry.com/patterns/library/roomy-raglan), [Nova](https://www.ravelry.com/patterns/library/nova-sweater-4), [Flax](https://www.ravelry.com/patterns/library/flax-worsted), [Gold Creek](https://www.ravelry.com/patterns/library/gold-creek-sweater), [Agnes](https://www.ravelry.com/patterns/library/agnes-sweater-10), [Good Old Raglan](https://www.ravelry.com/patterns/library/good-old-raglan) and [Salem](https://www.ravelry.com/patterns/library/salem-sweater-2).
 - A sample of comment pages for Step by Step, Nova, Roomy Raglan and Flax.
-- Not read: the pattern files themselves. A component missing from a listing page may still be in the file.
+- Pattern files: the table below comes from listing pages only, so a component missing there may still be in the file. The Step by Step file was read afterward (see below), as was Gold Creek's, which is not summarized here.
 
 The set is mostly adult pullovers, plus two child or baby patterns and one short-sleeved top.
 
@@ -36,6 +36,28 @@ Some free patterns say they are not fully tested: two were not test knitted or o
 | Asking how to change the neck, ease or a technique | Flax, Step by Step | Supports plain-language editing |
 
 These are individual comments, not a measure of how common each problem is, and reported errors were not checked.
+
+## Inside one pattern file: Step by Step (version 3)
+
+A seamless, top-down raglan in seven sizes, read December 24, 2026.
+
+**What it does well**
+
+- Explains how to choose a size, with the intended ease and a worked example.
+- Explains how to swatch, what to change if gauge is off, and why row gauge matters less here.
+- Defines its abbreviations in plain language and gives an overview of the construction before the instructions.
+- Puts optional neck shaping next to the plain version so the knitter can choose.
+- Gives stitch counts after the yoke increases and after dividing the body.
+
+**Gaps against the TKGA list**
+
+- No schematic.
+- The only finished measurement listed up front is the bust.
+- No skill level in the file, though it describes itself as a first garment project.
+- No stitch count after the sleeve decreases.
+- Metric only, and some steps lean on a long video.
+
+**Stitch counts checked:** cast-on, yoke totals (with and without neck shaping) and body counts add up in all seven sizes. A comment reported a mismatch in size B; the file’s numbers agree with each other (20 repeats), so it was not borne out in this version. Sleeve decreases and yarn amounts were not checked.
 
 ## A competitor to add
 
