@@ -27,7 +27,7 @@ Custom sweater generators already exist, so the app needs to win on the knitting
 
 ## First version (proposed)
 
-The first version is a web app for a plain set-in sleeve sweater. It is a Sweater Wizard replacement for Taresa’s mom, not yet a competitive product: existing tools already make custom set-in sleeve sweaters. Cables and lace, which Taresa’s mom loves, come after version one.
+The first version is a web app for a plain set-in sleeve pullover with a crew or V-neck. See the [version one plan](version-one-plan.md). It is a Sweater Wizard replacement for Taresa’s mom, not yet a competitive product: existing tools already make custom set-in sleeve sweaters. Cables and lace, which Taresa’s mom loves, come after version one.
 
 1. Enter body measurements, ease and swatch gauge.
 2. Generate printable written instructions and a dimensioned schematic.
@@ -47,7 +47,7 @@ Features for after version one are listed under Future enhancements.
 | Photo try-on | Knitter sees themselves in the planned sweater; illustrates the look, not the exact fit |
 | Live preview | Drawing updates as fit and length change |
 | Recalculation mid-project | Adjusts for a new gauge or length |
-| More styles and panels | Raglan, cardigans, V-necks |
+| More styles and panels | Raglan, cardigans |
 | Sharing with friends | Needed before competing with other tools |
 
 ## Risks, open questions and next steps
